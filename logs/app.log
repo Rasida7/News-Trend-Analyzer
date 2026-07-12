@@ -1,0 +1,156 @@
+2026-07-05 21:40:42,921 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-05 21:40:42,933 [INFO] NewsTrendAnalyzer: Database created at d:\Project\database\news.db
+2026-07-05 21:40:42,934 [INFO] NewsTrendAnalyzer: No existing news found. Inserting 50 dummy articles...
+2026-07-05 21:40:42,936 [INFO] NewsTrendAnalyzer: Inserted 50 dummy news articles.
+2026-07-05 21:40:42,936 [INFO] NewsTrendAnalyzer: No existing keywords found. Inserting 20 dummy keywords...
+2026-07-05 21:40:42,936 [INFO] NewsTrendAnalyzer: Inserted 20 dummy keywords.
+2026-07-05 21:40:42,937 [INFO] NewsTrendAnalyzer: No existing alerts found. Inserting 10 dummy alerts...
+2026-07-05 21:40:42,937 [INFO] NewsTrendAnalyzer: Inserted 10 dummy alerts.
+2026-07-05 21:40:42,938 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-05 21:40:42,938 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-05 21:40:43,294 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.16.103:5000
+2026-07-05 21:40:43,294 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-07-05 21:40:43,453 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-07-05 21:40:43,778 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-05 21:40:43,780 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-05 21:40:43,781 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-05 21:40:43,781 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-05 21:40:43,781 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-05 21:40:43,781 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-05 21:40:43,781 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-05 21:40:43,799 [WARNING] werkzeug:  * Debugger is active!
+2026-07-05 21:40:43,803 [INFO] werkzeug:  * Debugger PIN: 127-109-564
+2026-07-05 21:40:56,532 [INFO] NewsTrendAnalyzer: Dashboard page requested from 192.168.16.103
+2026-07-05 21:40:56,557 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Acer\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\encodings\\unicode_escape.py', reloading
+2026-07-05 21:40:56,645 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-07-05 21:40:57,055 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-05 21:40:57,056 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-05 21:40:57,056 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-05 21:40:57,056 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-05 21:40:57,056 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-05 21:40:57,057 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-05 21:40:57,057 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-05 21:40:57,071 [WARNING] werkzeug:  * Debugger is active!
+2026-07-05 21:40:57,074 [INFO] werkzeug:  * Debugger PIN: 127-109-564
+2026-07-05 21:40:57,096 [INFO] NewsTrendAnalyzer: Dashboard page requested from 192.168.16.103
+2026-07-05 21:40:57,106 [INFO] werkzeug: 192.168.16.103 - - [05/Jul/2026 21:40:57] "GET / HTTP/1.1" 200 -
+2026-07-05 21:40:57,201 [INFO] werkzeug: 192.168.16.103 - - [05/Jul/2026 21:40:57] "GET /static/style.css HTTP/1.1" 200 -
+2026-07-05 21:40:57,202 [INFO] werkzeug: 192.168.16.103 - - [05/Jul/2026 21:40:57] "GET /static/script.js HTTP/1.1" 200 -
+2026-07-05 21:40:57,618 [WARNING] NewsTrendAnalyzer: 404 Not Found: /favicon.ico
+2026-07-05 21:40:57,619 [INFO] werkzeug: 192.168.16.103 - - [05/Jul/2026 21:40:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-05 21:41:38,507 [INFO] NewsTrendAnalyzer: Dashboard page requested from 127.0.0.1
+2026-07-05 21:41:38,508 [INFO] werkzeug: 127.0.0.1 - - [05/Jul/2026 21:41:38] "GET / HTTP/1.1" 200 -
+2026-07-05 21:41:38,575 [INFO] werkzeug: 127.0.0.1 - - [05/Jul/2026 21:41:38] "GET /static/style.css HTTP/1.1" 200 -
+2026-07-05 21:41:38,615 [INFO] werkzeug: 127.0.0.1 - - [05/Jul/2026 21:41:38] "GET /static/script.js HTTP/1.1" 200 -
+2026-07-06 12:06:36,465 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-06 12:06:36,476 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-06 12:06:36,476 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-06 12:06:36,477 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-06 12:06:36,477 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-06 12:06:36,477 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-06 12:06:36,478 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-06 12:06:36,478 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-06 12:06:36,478 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-06 12:06:36,478 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-06 12:06:36,478 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-06 12:06:36,601 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.51.20.114:5000
+2026-07-06 12:06:36,602 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-07-06 12:06:36,602 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-07-06 12:06:36,658 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-07-06 12:06:36,658 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-07-06 12:06:37,215 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-06 12:06:37,216 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-06 12:06:37,217 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-06 12:06:37,219 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-06 12:06:37,219 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-06 12:06:37,219 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-06 12:06:37,219 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-06 12:06:37,220 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-06 12:06:37,220 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-06 12:06:37,220 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-06 12:06:37,221 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-06 12:06:37,221 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-06 12:06:37,221 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-06 12:06:37,222 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-06 12:06:37,247 [WARNING] werkzeug:  * Debugger is active!
+2026-07-06 12:06:37,249 [WARNING] werkzeug:  * Debugger is active!
+2026-07-06 12:06:37,252 [INFO] werkzeug:  * Debugger PIN: 124-944-965
+2026-07-06 12:06:37,254 [INFO] werkzeug:  * Debugger PIN: 124-944-965
+2026-07-06 12:06:37,308 [INFO] werkzeug:  * Detected change in 'D:\\Project\\.venv\\Lib\\site-packages\\werkzeug\\datastructures\\structures.py', reloading
+2026-07-06 12:06:37,397 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-07-06 12:06:37,398 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-07-06 12:06:37,853 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-06 12:06:37,855 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-06 12:06:37,856 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-06 12:06:37,856 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-06 12:06:37,856 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-06 12:06:37,856 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-06 12:06:37,857 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-06 12:06:37,857 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-06 12:06:37,857 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-06 12:06:37,859 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-06 12:06:37,859 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-06 12:06:37,859 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-06 12:06:37,860 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-06 12:06:37,860 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-06 12:06:37,882 [WARNING] werkzeug:  * Debugger is active!
+2026-07-06 12:06:37,885 [WARNING] werkzeug:  * Debugger is active!
+2026-07-06 12:06:37,886 [INFO] werkzeug:  * Debugger PIN: 124-944-965
+2026-07-06 12:06:37,889 [INFO] werkzeug:  * Debugger PIN: 124-944-965
+2026-07-06 12:06:48,060 [INFO] NewsTrendAnalyzer: Dashboard page requested from 10.51.20.114
+2026-07-06 12:06:48,123 [INFO] werkzeug: 10.51.20.114 - - [06/Jul/2026 12:06:48] "GET / HTTP/1.1" 200 -
+2026-07-06 12:06:48,347 [INFO] werkzeug: 10.51.20.114 - - [06/Jul/2026 12:06:48] "GET /static/script.js HTTP/1.1" 200 -
+2026-07-06 12:06:48,364 [INFO] werkzeug: 10.51.20.114 - - [06/Jul/2026 12:06:48] "GET /static/style.css HTTP/1.1" 200 -
+2026-07-06 12:06:50,758 [WARNING] NewsTrendAnalyzer: 404 Not Found: /favicon.ico
+2026-07-06 12:06:50,759 [INFO] werkzeug: 10.51.20.114 - - [06/Jul/2026 12:06:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-12 07:50:06,506 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-12 07:50:06,519 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-12 07:50:06,521 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-12 07:50:06,521 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-12 07:50:06,522 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-12 07:50:06,522 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-12 07:50:06,523 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-12 07:50:06,670 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.16.101:5000
+2026-07-12 07:50:06,670 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-07-12 07:50:06,738 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-07-12 07:50:07,329 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-12 07:50:07,331 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-12 07:50:07,332 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-12 07:50:07,332 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-12 07:50:07,333 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-12 07:50:07,334 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-12 07:50:07,334 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-12 07:50:07,361 [WARNING] werkzeug:  * Debugger is active!
+2026-07-12 07:50:07,367 [INFO] werkzeug:  * Debugger PIN: 107-602-971
+2026-07-12 07:50:16,201 [INFO] NewsTrendAnalyzer: Dashboard page requested from 192.168.16.101
+2026-07-12 07:50:16,339 [INFO] werkzeug: 192.168.16.101 - - [12/Jul/2026 07:50:16] "GET / HTTP/1.1" 200 -
+2026-07-12 07:50:16,551 [INFO] werkzeug: 192.168.16.101 - - [12/Jul/2026 07:50:16] "GET /static/script.js HTTP/1.1" 200 -
+2026-07-12 07:50:16,558 [INFO] werkzeug: 192.168.16.101 - - [12/Jul/2026 07:50:16] "GET /static/style.css HTTP/1.1" 200 -
+2026-07-12 07:50:17,126 [WARNING] NewsTrendAnalyzer: 404 Not Found: /favicon.ico
+2026-07-12 07:50:17,127 [INFO] werkzeug: 192.168.16.101 - - [12/Jul/2026 07:50:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-12 07:56:58,675 [INFO] werkzeug:  * Detected change in 'C:\\Users\\Acer\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\Lib\\collections\\__init__.py', reloading
+2026-07-12 07:56:58,788 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)
+2026-07-12 07:56:59,476 [INFO] NewsTrendAnalyzer: Initializing News Trend Analyzer...
+2026-07-12 07:56:59,480 [INFO] NewsTrendAnalyzer: Database already existed at d:\Project\database\news.db
+2026-07-12 07:56:59,481 [INFO] NewsTrendAnalyzer: News table already populated (50 rows). Skipping seed.
+2026-07-12 07:56:59,482 [INFO] NewsTrendAnalyzer: Keywords table already populated (20 rows). Skipping seed.
+2026-07-12 07:56:59,482 [INFO] NewsTrendAnalyzer: Alerts table already populated (10 rows). Skipping seed.
+2026-07-12 07:56:59,482 [INFO] NewsTrendAnalyzer: Initialization complete.
+2026-07-12 07:56:59,483 [INFO] NewsTrendAnalyzer: Starting News Trend Analyzer server on 0.0.0.0:5000 (debug=True)
+2026-07-12 07:56:59,526 [WARNING] werkzeug:  * Debugger is active!
+2026-07-12 07:56:59,530 [INFO] werkzeug:  * Debugger PIN: 107-602-971
+2026-07-12 07:57:44,697 [INFO] NewsTrendAnalyzer: Dashboard page requested from 192.168.16.101
+2026-07-12 07:57:44,726 [INFO] werkzeug: 192.168.16.101 - - [12/Jul/2026 07:57:44] "GET / HTTP/1.1" 200 -
+2026-07-12 07:57:44,948 [INFO] werkzeug: 192.168.16.101 - - [12/Jul/2026 07:57:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-07-12 07:57:44,950 [INFO] werkzeug: 192.168.16.101 - - [12/Jul/2026 07:57:44] "[36mGET /static/script.js HTTP/1.1[0m" 304 -
+2026-07-12 07:59:47,800 [INFO] werkzeug:  * Detected change in 'd:\\Project\\app.py', reloading
+2026-07-12 07:59:47,912 [INFO] werkzeug:  * Restarting with watchdog (windowsapi)

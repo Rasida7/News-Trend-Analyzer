@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+database/news.db
+.env
+venv/
+.vscode/
